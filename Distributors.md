@@ -1,5 +1,5 @@
 # Density Wave Distributor
-The Density Wave Distributor, distributes the stars with an algorithm that approximates spiral galaxy structure.
+The Density Wave Distributor distributes the stars with an algorithm that approximates spiral galaxy structure.
 
 ![](https://galaxia.simeonradivoev.com/images/Distributors/density_wave_options.png)
 
@@ -32,8 +32,8 @@ The Image Distributor uses a grayscale image to determine the normal distributio
 
 * The Distribution map controls the normal distribution of the particles as a function of the grayscale. White areas will have more stars and black areas will have none.
 * The Color Map Controls the color of the particles.
-* The Height map controls the height of the particles. White areas will be more high than black areas.
-* The Height distribution controls the multiplication of the height Map as a function of distance from the center of the galaxy to the edge.
+* The Heightmap controls the height of the particles. White areas will be higher than black areas.
+* The Height distribution controls the multiplication of the heightMap as a function of distance from the center of the galaxy to the edge.
 * The Color Contribution controls how much will the color blend with the color from the Particle Prefabs.
 
 ![](https://galaxia.simeonradivoev.com/images/Whirlpool%20Galaxy.png)
