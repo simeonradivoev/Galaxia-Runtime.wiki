@@ -61,4 +61,4 @@ public class SineDistributor : ParticleDistributor {
 
 Now you can choose your distributor from any GalaxyPrefab. And of course the results!
 
-![](https://galaxia.simeonradivoev.com/images/CustomDitributors/SineDistributor.png)
+![](https://raw.githubusercontent.com/wiki/simeonradivoev/galaxia-runtime/Images/SineDistributor.png)
