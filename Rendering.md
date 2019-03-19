@@ -3,11 +3,11 @@ Galaxia has 2 types of rendering. One is GPU rendering and the other is Particle
 ## GPU Rendering
 > When using GPU rendering the Galaxy can be previewed in the editor when while not playing. Something that is not possible when using Particle System rendering.
 
-![](https://galaxia.simeonradivoev.com/images/Rendering/galaxy_editor_preview.png)
+![](https://raw.githubusercontent.com/wiki/simeonradivoev/galaxia-runtime/Images/galaxy_editor_preview.png)
 
 GPU rendering is done mainly on the GPU by utilizing Geometry shaders (DirectX 11+) or in the case of OpenGL and DirectX 10 or lower, shader that constructs the quads. If GPU rendering is chosen as the rendering method, Galaxia checks if the system supports Geometry shaders or if the system only supports OpenGL and chooses the appropriate shader for rendering.
 
-![](https://galaxia.simeonradivoev.com/images/Rendering/GPU_rendering_option.png)
+![](https://raw.githubusercontent.com/wiki/simeonradivoev/galaxia-runtime/Images/GPU_rendering_option.png)
 
 What GPU rendering does behind the scenes is each frame the Galaxy uses Graphics.DrawMeshNow to send a basic mesh with the star info to the GPU. Then the GPU renders the given mesh using the special Galaxia shaders. These shaders handle the rotation and quad generation to offload the work that needs to be done by the GPU.
 
@@ -16,7 +16,7 @@ If the GPU option is disabled then Galaxia uses a Particle System Rendering. All
 
 > Particle System rendering does not allow for Editor Previews while not playing, but that does not mean it cannot be previewed while playing.
 
-![](https://galaxia.simeonradivoev.com/images/Rendering/cpu_galaxy_editor_preview.png)
+![](https://raw.githubusercontent.com/wiki/simeonradivoev/galaxia-runtime/Images/cpu_galaxy_editor_preview.png)
 
 A particle system is generated once the game starts and then it's populated with particles each time the galaxy prefab changes. That means that the Unity particle system is basically recreated each time the galaxy changes. The good thing is that if the galaxy is static and does not change, the particles system does not change as well. All the rendering is handled internally by the Unity particle system itself.
 This option is mainly used for compatibility reasons and if the target platform does not support advanced shaders. It also has the benefit that the particle system is part of the Unity engine and all is constantly updated by the Unity team.
@@ -31,7 +31,7 @@ That means that the off-screen renderer acts like an Image Effect and requires t
 
 To use the off-screen particle renderer just add the Off-screen Galaxy Renderer component to an existing camera and assign the galaxy to be rendered.
 
-![](https://galaxia.simeonradivoev.com/images/Rendering/offscreen_rendering_component_on_camera.png)
+![](https://raw.githubusercontent.com/wiki/simeonradivoev/galaxia-runtime/Images/offscreen_rendering_component_on_camera.png)
 
 The Off-screen Renderer automatically disables the rendering of the Galaxy component and takes it over.
 You can adjust by how much the galaxy is downsampled. This controls the resolution the galaxy is rendered at. The Higher the number the lower the resolution is.
@@ -43,6 +43,6 @@ The mesh and particles are stored in the Object in the scene that has the Galaxy
 
 > Saving large galaxies with Save meshes or Save Particles options can cause performance issues and sizes of scenes to increase dramatically.
 
-![](https://galaxia.simeonradivoev.com/images/Rendering/galaxy_component_with_particle_saving.png)
+![](https://raw.githubusercontent.com/wiki/simeonradivoev/galaxia-runtime/Images/galaxy_component_with_particle_saving.png)
 
 Frustum culling was also introduced in version 0.4 of Galaxia. It allows for a GPU rendered galaxy to be culled when the galaxy is off-screen. This option does nothing if GPU rendering is not enabled. Frustum culling for Particle System rendering is handled by the particle system itself.
