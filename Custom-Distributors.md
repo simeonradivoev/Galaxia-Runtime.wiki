@@ -1,4 +1,4 @@
-To create custom distirbutor all you need is to create a new class that inherets from ParticleDistributor. Let's create one and call it SineDistributor. Then we override the Process function.
+To create custom distributor all you need is to create a new class that inherits from ParticleDistributor. Let's create one and call it SineDistributor. Then we override the Process function.
 
 ```csharp
 public class SineDistributor : ParticleDistributor
@@ -23,7 +23,7 @@ float height = Height * Mathf.Sin(Mathf.PI * 2 * posPer) * Mathf.Cos(Mathf.PI * 
 context.particle.position = new Vector3(posPer, height, randomZ) * Spread * context.galaxy.Size;
 ```
 
-We can then use a building function to automaticly assign the Color, Scale and Rotation based on the Particle Prefab Properties.
+We can then use a building function to automatically assign the Color, Scale, and Rotation based on the Particle Prefab Properties.
 
 ```csharp
 ProcessProperties(context, context.particle.position,0);
@@ -59,6 +59,6 @@ public class SineDistributor : ParticleDistributor {
 }
 ```
 
-Now you can choose your ditributor from any GalaxyPrefab. And of course the results!
+Now you can choose your distributor from any GalaxyPrefab. And of course the results!
 
 ![](https://galaxia.simeonradivoev.com/images/CustomDitributors/SineDistributor.png)
