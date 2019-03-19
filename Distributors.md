@@ -1,7 +1,7 @@
 # Density Wave Distributor
 The Density Wave Distributor distributes the stars with an algorithm that approximates spiral galaxy structure.
 
-![](https://galaxia.simeonradivoev.com/images/Distributors/density_wave_options.png)
+![](https://raw.githubusercontent.com/wiki/simeonradivoev/galaxia-runtime/Images/density_wave_options.png)
 
 The Density Wave Distributor has 8 options.
 * The Periapsis and Apsis Distance govern the size of the eclipse, therefore the size of the galaxy.
@@ -11,24 +11,24 @@ The Density Wave Distributor has 8 options.
 * Height Variance controls the amount that height varies.
 * Controls the distribution of the height from the center to the edge of the galaxy.
 
-![](https://galaxia.simeonradivoev.com/images/spiral_galaxy.png)
+![](https://raw.githubusercontent.com/wiki/simeonradivoev/galaxia-runtime/Images/spiral_galaxy.png)
 
 The Density Wave algorithm in Galaxia produces only 2 spiral arms.
 
 # Gaussian Distributor
 The Gaussian Distributor resembles the distribution of an oval galaxy or a star cluster.
 
-![](https://galaxia.simeonradivoev.com/images/Distributors/guassian_distributor_options.png)
+![](https://raw.githubusercontent.com/wiki/simeonradivoev/galaxia-runtime/Images/guassian_distributor_options.png)
 
 The Gaussian Distributor has only one option.
 The Variation controls how spread will the particles be.
 
-![](https://galaxia.simeonradivoev.com/images/star_cluster.png)
+![](https://raw.githubusercontent.com/wiki/simeonradivoev/galaxia-runtime/Images/star_cluster.png)
 
 # Image Distributor
 The Image Distributor uses a grayscale image to determine the normal distribution of the particles. An Image can also be used to control the Color and Height of the particles.
 
-![](https://galaxia.simeonradivoev.com/images/Distributors/image_distributor_options.png)
+![](https://raw.githubusercontent.com/wiki/simeonradivoev/galaxia-runtime/Images/image_distributor_options.png)
 
 * The Distribution map controls the normal distribution of the particles as a function of the grayscale. White areas will have more stars and black areas will have none.
 * The Color Map Controls the color of the particles.
@@ -36,5 +36,5 @@ The Image Distributor uses a grayscale image to determine the normal distributio
 * The Height distribution controls the multiplication of the heightMap as a function of distance from the center of the galaxy to the edge.
 * The Color Contribution controls how much will the color blend with the color from the Particle Prefabs.
 
-![](https://galaxia.simeonradivoev.com/images/Whirlpool%20Galaxy.png)
-![](https://galaxia.simeonradivoev.com/images/NGC%201365.png)
+![](https://raw.githubusercontent.com/wiki/simeonradivoev/galaxia-runtime/Images/Whirlpool%20Galaxy.png)
+![](https://raw.githubusercontent.com/wiki/simeonradivoev/galaxia-runtime/Images/NGC%201365.png)
