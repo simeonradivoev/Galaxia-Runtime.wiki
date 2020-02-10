@@ -2,7 +2,7 @@ Let's start by creating a new GameObject and assigning a Galaxy Component, like 
 
 ![](https://raw.githubusercontent.com/wiki/simeonradivoev/galaxia-runtime/Images/Galaxy_component_example.png)
 
-Note that this is just a holder for our Galaxy. The real meat of the galaxy is theGalaxy Prefab.
+Note that this is just a holder for our Galaxy. The real meat of the galaxy is the Gallaxy Prefab.
 The 'Galaxy' option is what we want to change. Next, we want to create a new Galaxy Prefab and populate it with our stars. The Galaxy Prefab is an asset, so to create one we must go to 'Assets/Create/Galaxy Prefab'. 
 
 After we have created a new Galaxy Prefab you will be greeted by an empty Galaxy Prefab with a [Density Wave Distributor](#DensityWaveDistributor).
