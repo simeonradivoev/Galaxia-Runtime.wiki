@@ -1,5 +1,5 @@
 # Density Wave Distributor
-The Density Wave Distributor distributes the stars with an algorithm that approximates spiral galaxy structure.
+The Density Wave Distributor distributes the stars with an algorithm that approximates a spiral galaxy structure.
 
 ![](https://raw.githubusercontent.com/wiki/simeonradivoev/galaxia-runtime/Images/density_wave_options.png)
 
