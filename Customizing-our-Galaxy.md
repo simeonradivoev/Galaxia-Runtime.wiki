@@ -1,5 +1,5 @@
 Now that we have our basic Galaxy, the stars look a bit uniform. So we want to decrease the star count, and use a Perlin Distribution for the size.
-First of, if we are to use the Perlin distribution we need to change the size distribution curve itself. The Perlin distribution samples the distribution curve itself. For low values we want the curve to be low and for high values we want it to be hight, that means a linear curve like so:
+First of all, if we are to use the Perlin distribution we need to change the size distribution curve itself. The Perlin distribution samples the distribution curve itself. For low values we want the curve to be low and for high values we want it to be hight, that means a linear curve like so:
 
 ![](https://raw.githubusercontent.com/wiki/simeonradivoev/galaxia-runtime/Images/star_size_distribution_curve.png)
 
@@ -16,7 +16,7 @@ Looks good, but we have lost the bright glowing core. We can change that by adju
 
 ![](https://raw.githubusercontent.com/wiki/simeonradivoev/galaxia-runtime/Images/larger_dust_size_preview.png)
 
-Ah, mush better, but there is something missing. I know! Let's add some larger stars. Create a new Particle Prefab with a 'Big Stars' preset and change the Count to 50,000.
+Ah, much better, but there is something missing. I know! Let's add some larger stars. Create a new Particle Prefab with a 'Big Stars' preset and change the Count to 50,000.
 
 ![](https://raw.githubusercontent.com/wiki/simeonradivoev/galaxia-runtime/Images/large_stars_preview.png)
 
