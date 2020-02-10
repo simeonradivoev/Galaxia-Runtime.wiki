@@ -1,4 +1,4 @@
-To create custom distributor all you need is to create a new class that inherits from ParticleDistributor. Let's create one and call it SineDistributor. Then we override the Process function.
+To create a custom distributor all you need is to create a new class that inherits from ParticleDistributor. Let's create one and call it SineDistributor. Then we override the Process function.
 
 ```csharp
 public class SineDistributor : ParticleDistributor
@@ -10,7 +10,7 @@ public class SineDistributor : ParticleDistributor
 }
 ```
 
-Then we need to position our particles. In our case we will use Sine and Cosine to do so.
+Then we need to position our particles. In our case, we will use Sine and Cosine to do so.
 
 ```csharp
 //here we assign the position of the particles
